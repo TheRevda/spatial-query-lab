@@ -1,0 +1,3 @@
+algorithm,entities,queries,seed,candidates,elapsed_ms,checksum
+linear,10000,300,42,3000000,18.069,30274567
+grid,10000,300,42,16301,0.834,30274567
